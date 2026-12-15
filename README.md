@@ -4,10 +4,12 @@
 <!-- ========================================= -->
 
 <div align="center">
-
-<img src="assets/nitishxai-banner.png" width="100%" alt="NitishXAI Developer Banner"/>
-
-<br/>
+  <img
+    src="https://raw.githubusercontent.com/Nitishxai/Nitishxai/main/assets/nitishxai-banner.png"
+    width="100%"
+    alt="NitishXAI Developer Banner"
+  />
+</div>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Nitish+Pal;Aspiring+AI+Engineer;AI+%26+Machine+Learning+Student;Exploring+Agentic+AI+%26+MCP;Building+Intelligent+AI+Products" alt="Animated Introduction"/>
 
@@ -209,7 +211,11 @@ A technology learning and collaboration community.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nitishxai&bg_color=0d1117&color=58a6ff&line=ffd43b&point=ffffff&area=true&hide_border=true" alt="Contribution Graph"/>
+<img
+  src="https://ghchart.rshah.org/58A6FF/Nitishxai"
+  alt="NitishXAI GitHub Contribution Graph"
+  width="100%"
+/>
 
 </div>
 
