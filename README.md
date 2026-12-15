@@ -6,7 +6,7 @@
 <div align="center">
 
 <!-- EXISTING CUSTOM BANNER -->
-<img src="./assets/nitishxai-banner.png" width="100%" alt="NitishXAI Banner"/>
+<img src="./nitishxai-banner.png" width="100%" alt="NitishXAI Banner"/>
 
 <br/>
 
