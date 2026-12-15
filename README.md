@@ -1,126 +1,112 @@
 
-<!-- =============== NITISHXAI PROFILE =============== -->
+<!-- ============== NITISHXAI PROFILE ============== -->
 
 <div align="center">
 
-<img src="3bfaba1e-1662-4ef1-8138-28041007a977.png" width="100%" alt="NitishXAI GitHub Banner"/>
+<img src="assets/nitishxai-banner.png" width="100%" alt="NitishXAI Banner"/>
 
 <br/>
 
-# NITISH PAL
-
-### Aspiring AI Engineer | AI & ML Student | Builder
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFD43B&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+AI-Powered+Products;Exploring+Agentic+AI+%26+MCP;Turning+Ideas+Into+Real+Projects" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Aspiring+AI+Engineer;Developer+%7C+AI+Builder;Exploring+Agentic+AI+%26+MCP;Building+Intelligent+Applications;Learning+%7C+Building+%7C+Innovating" alt="Animated Introduction"/>
 
 <p>
 <a href="https://github.com/Nitishxai">
-<img src="https://img.shields.io/badge/GitHub-NitishXAI-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-NitishXAI-black?style=for-the-badge&logo=github"/>
 </a>
 <a href="https://linkedin.com/in/nitish-pal-5b4265369/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
 </a>
 <a href="https://instagram.com/NitishXAI">
 <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram"/>
 </a>
 </p>
 
-**BUILD • LEARN • INNOVATE**
-
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨🏻‍💻 About Me
 
 Hi, I'm **Nitish Pal**, a Computer Science student specializing in Artificial Intelligence and Machine Learning.
 
-I'm passionate about exploring emerging AI technologies, developing intelligent applications, and building solutions that address real-world problems.
+I'm an aspiring AI Engineer interested in building intelligent systems, exploring emerging technologies, and developing AI-powered products.
 
-- 🤖 Exploring Artificial Intelligence and Agentic AI.
-- 🧠 Learning Python, RAG, MCP and AI Engineering.
-- ⚙️ Exploring AI Agents and workflow automation.
-- 💻 Building AI-powered applications and developer tools.
-- 🌐 Interested in Web Development and Open Source.
-- 🚀 Participating in technology communities and hackathons.
-
----
-
-## 🎯 Current Focus
-
-| Domain | Focus Areas |
-|---|---|
-| AI Engineering | AI Applications, LLMs |
-| Agentic AI | AI Agents, Multi-Agent Systems |
-| MCP | Model Context Protocol, Developer Tools |
-| RAG | Retrieval-Augmented Generation |
-| Programming | Python, JavaScript |
-| Automation | AI Workflows, Browser Automation |
-| Web Development | Frontend, Backend, APIs |
+- 🤖 Exploring Artificial Intelligence & Agentic AI.
+- 🐍 Learning Python and AI Engineering.
+- 🧠 Exploring RAG, LLMs and MCP.
+- ⚙️ Building AI agents and automation workflows.
+- 💻 Developing AI-powered applications.
+- 🌍 Interested in Open Source and developer communities.
 
 ---
 
-## 🛠️ Technical Skills
+## ⚡ Current Focus
 
-**Programming & Web Development**
+```text
+AI Engineering       █████████░  Exploring
+Agentic AI           ████████░░  Learning
+Python               ███████░░░  Learning
+MCP & RAG            ███████░░░  Exploring
+Web Development      ████████░░  Building
+AI Automation        ███████░░░  Experimenting
+```
+
+---
+
+## 🧰 Tech Stack
+
+**Languages & Web**
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,js,html,css,ts,react,tailwind" alt="Programming Skills"/>
+<img src="https://skillicons.dev/icons?i=python,js,html,css,ts,react,tailwind" />
 </p>
 
-**Developer Tools & Technologies**
+**Tools & Platforms**
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,supabase,bun" alt="Developer Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,supabase,bun,ollama" />
 </p>
 
-**AI & Emerging Technologies**
+**AI Technologies**
 
 <p>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-Exploring-blue?style=flat-square"/>
-<img src="https://img.shields.io/badge/Agentic_AI-Exploring-purple?style=flat-square"/>
-<img src="https://img.shields.io/badge/MCP-Learning-yellow?style=flat-square"/>
-<img src="https://img.shields.io/badge/RAG-Learning-green?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI_Automation-Exploring-orange?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI-Engineering-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agentic-AI-purple?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Model_Context_Protocol-MCP-black?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-Exploring-green?style=for-the-badge"/>
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-Projects I'm developing, exploring and contributing to.
+<div align="center">
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🌐 Universal Developer MCP</h3>
+### 🌐 Universal Developer MCP
 
-A developer-focused Model Context Protocol project exploring ways to connect AI assistants with developer workflows.
+Developer-focused Model Context Protocol project exploring AI assistant integration with developer workflows.
 
-**Focus Areas**
-- Model Context Protocol
-- AI Integration
-- Developer Tools
+**Technologies:** MCP · AI · Developer Tools
 
 <a href="https://github.com/Nitishxai/universal-developer-mcp">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-FFD43B?style=for-the-badge&logo=github&logoColor=black" alt="View Repository"/>
+<img src="https://img.shields.io/badge/Explore_Project-FFD43B?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🏪 Dukaan Sathi AI</h3>
+### 🏪 Dukaan Sathi AI
 
-An AI-powered assistant concept designed to simplify everyday workflows for local shop owners.
+AI-powered assistant concept for simplifying everyday workflows for local shop owners.
 
-**Focus Areas**
-- AI Applications
-- Business Automation
-- Voice Interaction
+**Technologies:** AI · Python · Automation
 
 <a href="https://github.com/Nitishxai/dukaan-saathi-ai">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-FFD43B?style=for-the-badge&logo=github&logoColor=black" alt="View Repository"/>
+<img src="https://img.shields.io/badge/Explore_Project-FFD43B?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 </td>
@@ -129,26 +115,20 @@ An AI-powered assistant concept designed to simplify everyday workflows for loca
 <tr>
 <td width="50%" valign="top">
 
-<h3>🤖 AgentPilot AI</h3>
+### 🤖 AgentPilot AI
 
-An AI browser automation project exploring intelligent browser-based workflows.
+AI browser automation project exploring intelligent browser-based workflows.
 
-**Focus Areas**
-- AI Agents
-- Browser Automation
-- Web Technologies
+**Focus:** AI Agents · Browser Automation
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🧠 NexaMind</h3>
+### 🧠 NexaMind
 
-A local-first AI experimentation project exploring AI-powered workflows and local models.
+Local-first AI experimentation with local models and AI-powered workflows.
 
-**Focus Areas**
-- Local AI
-- Ollama
-- Automation
+**Focus:** Local AI · Ollama · Automation
 
 </td>
 </tr>
@@ -156,30 +136,26 @@ A local-first AI experimentation project exploring AI-powered workflows and loca
 <tr>
 <td width="50%" valign="top">
 
-<h3>🌙 MOON AI</h3>
+### 🌙 MOON AI
 
-An AI integration and automation platform concept focused on models, plugins, agents and workflows.
+AI integration and automation platform concept.
 
-**Focus Areas**
-- AI Integration
-- Plugin Management
-- Workflow Automation
+**Focus:** AI Models · Plugins · Workflows
 
 </td>
 <td width="50%" valign="top">
 
-<h3>⚡ ELQENZA</h3>
+### ⚡ ELQENZA
 
-A technology learning and collaboration community focused on helping students explore AI, technology and innovation.
+Technology learning and collaboration community.
 
-**Focus Areas**
-- AI Learning
-- Community Building
-- Collaboration
+**Focus:** AI Learning · Community · Innovation
 
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
@@ -187,17 +163,13 @@ A technology learning and collaboration community focused on helping students ex
 
 <div align="center">
 
-<a href="https://github.com/Nitishxai">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Nitishxai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nitishxai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<a href="https://github.com/Nitishxai">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitishxai&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitishxai&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Nitishxai&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Nitishxai&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -207,51 +179,47 @@ A technology learning and collaboration community focused on helping students ex
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nitishxai&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nitishxai&bg_color=0d1117&color=58a6ff&line=ffd43b&point=ffffff&area=true&hide_border=true" />
 
 </div>
 
 ---
 
-## 🏆 Community & Activities
+## 🏆 Community & Leadership
 
-- 🌍 Global Student Ambassador (GSA) 2026.
-- ☁️ AWS Community Core Team.
-- 🎓 Celesta IIT Patna Campus Ambassador.
-- 🚀 E-Cell – Additional Secretary.
-- 💡 Exploring AI and developer communities.
-- 🤝 Participating in hackathons and collaborative projects.
+- 🌍 Global Student Ambassador (GSA) 2026
+- ☁️ AWS Community Core Team
+- 🎓 Celesta IIT Patna Campus Ambassador
+- 🚀 E-Cell – Additional Secretary
+- 🤝 Active in AI and developer communities
+- 💡 Exploring hackathons and open-source projects
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, AI enthusiasts, builders and technology communities.
-
 <div align="center">
+
+**Interested in AI, development, innovation and collaboration? Let's connect.**
 
 <a href="https://github.com/Nitishxai">
-<img src="https://img.shields.io/badge/GitHub-NitishXAI-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
-
 <a href="https://linkedin.com/in/nitish-pal-5b4265369/">
-<img src="https://img.shields.io/badge/LinkedIn-Nitish_Pal-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
-
 <a href="https://instagram.com/NitishXAI">
-<img src="https://img.shields.io/badge/Instagram-NitishXAI-E4405F?style=for-the-badge&logo=instagram"/>
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram"/>
 </a>
 
-</div>
+<br/><br/>
 
----
-
-<div align="center">
-
-### BUILD • LEARN • INNOVATE
+### ⚡ BUILD • LEARN • INNOVATE
 
 **Exploring Technology. Building What's Next.**
 
-*Let's Build Something Extraordinary Together.* 🚀
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=FFD43B&center=true&vCenter=true&width=500&lines=Think+Beyond+Limits;Build+Real+World+Solutions;Keep+Learning+Every+Day" />
 
 </div>
+
+<!-- ============== END OF PROFILE ============== -->
