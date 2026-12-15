@@ -88,6 +88,7 @@ Exploring ways to connect AI assistants with developer
 workflows through MCP.
 
 **Focus:** MCP | AI Integration | Developer Tools
+[view Repository](https://github.com/Nitishxai/universal-developer-mcp)
 
 ### 2. Dukaan Sathi AI
 
