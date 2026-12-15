@@ -5,7 +5,7 @@
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/Nitishxai/Nitishxai/main/assets/nitishxai-banner.png"
+    src="https://cdn.jsdelivr.net/gh/Nitish-PAL/nitishxai-banner.png@main/assets/nitishxai-banner.png"
     width="100%"
     alt="NitishXAI Developer Banner"
   />
