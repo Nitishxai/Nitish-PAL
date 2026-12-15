@@ -5,11 +5,12 @@
 
 <div align="center">
   <img
-    src="https://cdn.jsdelivr.net/gh/Nitish-PAL/nitishxai-banner.png@main/assets/nitishxai-banner.png"
+    src="./assets/nitishxai-banner.png"
     width="100%"
     alt="NitishXAI Developer Banner"
   />
 </div>
+  
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Nitish+Pal;Aspiring+AI+Engineer;AI+%26+Machine+Learning+Student;Exploring+Agentic+AI+%26+MCP;Building+Intelligent+AI+Products" alt="Animated Introduction"/>
 
